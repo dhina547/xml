@@ -1,0 +1,87 @@
+/**
+ * Page Component Styles
+ * Manages layout and error display
+ */
+
+.page-container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Global Error Message */
+.global-error {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #fee2e2;
+  border-bottom: 2px solid var(--error-color);
+  padding: 1rem;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.error-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: var(--error-color);
+  font-weight: 500;
+}
+
+.error-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.error-text {
+  flex: 1;
+}
+
+.error-close {
+  background: none;
+  border: none;
+  color: var(--error-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: var(--transition);
+}
+
+.error-close:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .global-error {
+    padding: 0.75rem 1rem;
+  }
+
+  .error-content {
+    gap: 0.5rem;
+  }
+
+  .error-icon {
+    font-size: 1rem;
+  }
+
+  .error-text {
+    font-size: 0.875rem;
+  }
+}

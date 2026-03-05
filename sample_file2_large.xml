@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization>
+  <metadata>
+    <created>2024-02-01</created>
+    <version>1.1</version>
+    <company>TechCorp Industries Global</company>
+  </metadata>
+  
+  <departments>
+    <department id="D001">
+      <name>Engineering</name>
+      <location>San Francisco Bay Area</location>
+      <budget>600000</budget>
+      <manager>Alice Johnson</manager>
+      <employees_count>30</employees_count>
+    </department>
+    
+    <department id="D002">
+      <name>Marketing &amp; Communications</name>
+      <location>New York</location>
+      <budget>350000</budget>
+      <manager>Bob Smith</manager>
+      <employees_count>18</employees_count>
+    </department>
+    
+    <department id="D003">
+      <name>People Operations</name>
+      <location>Chicago</location>
+      <budget>180000</budget>
+      <manager>Carol Williams</manager>
+      <employees_count>10</employees_count>
+    </department>
+    
+    <department id="D004">
+      <name>Enterprise Sales</name>
+      <location>Los Angeles</location>
+      <budget>450000</budget>
+      <manager>David Martinez</manager>
+      <employees_count>25</employees_count>
+    </department>
+    
+    <department id="D005">
+      <name>Operations</name>
+      <location>Seattle</location>
+      <budget>250000</budget>
+      <manager>Emma Davis</manager>
+      <employees_count>12</employees_count>
+    </department>
+    
+    <department id="D006">
+      <name>Finance</name>
+      <location>Boston</location>
+      <budget>200000</budget>
+      <manager>Frank Thompson</manager>
+      <employees_count>8</employees_count>
+    </department>
+  </departments>
+  
+  <employees>
+    <employee id="E001">
+      <first_name>John</first_name>
+      <last_name>Doe</last_name>
+      <email>john.doe@techcorp.com</email>
+      <department_id>D001</department_id>
+      <position>Principal Engineer</position>
+      <salary>105000</salary>
+      <start_date>2020-03-15</start_date>
+      <phone>415-555-0101</phone>
+    </employee>
+    
+    <employee id="E002">
+      <first_name>Jane</first_name>
+      <last_name>Smith</last_name>
+      <email>jane.smith@techcorp.com</email>
+      <department_id>D001</department_id>
+      <position>Senior Engineer</position>
+      <salary>82000</salary>
+      <start_date>2021-06-20</start_date>
+      <phone>415-555-0102</phone>
+    </employee>
+    
+    <employee id="E003">
+      <first_name>Robert</first_name>
+      <last_name>Brown</last_name>
+      <email>robert.brown@techcorp.com</email>
+      <department_id>D002</department_id>
+      <position>VP Marketing</position>
+      <salary>95000</salary>
+      <start_date>2019-01-10</start_date>
+      <phone>212-555-0103</phone>
+    </employee>
+    
+    <employee id="E004">
+      <first_name>Lisa</first_name>
+      <last_name>Anderson</last_name>
+      <email>lisa.anderson@techcorp.com</email>
+      <department_id>D002</department_id>
+      <position>Brand Manager</position>
+      <salary>62000</salary>
+      <start_date>2022-02-14</start_date>
+      <phone>212-555-0104</phone>
+    </employee>
+    
+    <employee id="E005">
+      <first_name>Michael</first_name>
+      <last_name>Wilson</last_name>
+      <email>michael.wilson@techcorp.com</email>
+      <department_id>D003</department_id>
+      <position>VP People Operations</position>
+      <salary>95000</salary>
+      <start_date>2018-05-01</start_date>
+      <phone>312-555-0105</phone>
+    </employee>
+    
+    <employee id="E006">
+      <first_name>Sarah</first_name>
+      <last_name>Taylor</last_name>
+      <email>sarah.taylor@techcorp.com</email>
+      <department_id>D004</department_id>
+      <position>VP Sales</position>
+      <salary>105000</salary>
+      <start_date>2017-09-01</start_date>
+      <phone>213-555-0106</phone>
+    </employee>
+    
+    <employee id="E007">
+      <first_name>James</first_name>
+      <last_name>Garcia</last_name>
+      <email>james.garcia@techcorp.com</email>
+      <department_id>D004</department_id>
+      <position>Account Executive</position>
+      <salary>72000</salary>
+      <start_date>2021-11-15</start_date>
+      <phone>213-555-0107</phone>
+    </employee>
+    
+    <employee id="E008">
+      <first_name>Jennifer</first_name>
+      <last_name>Lee</last_name>
+      <email>jennifer.lee@techcorp.com</email>
+      <department_id>D005</department_id>
+      <position>Director of Operations</position>
+      <salary>85000</salary>
+      <start_date>2020-04-20</start_date>
+      <phone>206-555-0108</phone>
+    </employee>
+    
+    <employee id="E009">
+      <first_name>Christopher</first_name>
+      <last_name>White</last_name>
+      <email>christopher.white@techcorp.com</email>
+      <department_id>D001</department_id>
+      <position>Senior QA Engineer</position>
+      <salary>78000</salary>
+      <start_date>2021-08-10</start_date>
+      <phone>415-555-0109</phone>
+    </employee>
+    
+    <employee id="E010">
+      <first_name>Angela</first_name>
+      <last_name>Johnson</last_name>
+      <email>angela.johnson@techcorp.com</email>
+      <department_id>D002</department_id>
+      <position>Senior Content Manager</position>
+      <salary>65000</salary>
+      <start_date>2022-03-01</start_date>
+      <phone>212-555-0110</phone>
+    </employee>
+    
+    <employee id="E011">
+      <first_name>Daniel</first_name>
+      <last_name>Martinez</last_name>
+      <email>daniel.martinez@techcorp.com</email>
+      <department_id>D005</department_id>
+      <position>Supply Chain Manager</position>
+      <salary>60000</salary>
+      <start_date>2021-07-05</start_date>
+      <phone>206-555-0111</phone>
+    </employee>
+    
+    <employee id="E012">
+      <first_name>Patricia</first_name>
+      <last_name>Robinson</last_name>
+      <email>patricia.robinson@techcorp.com</email>
+      <department_id>D001</department_id>
+      <position>Infrastructure Engineer</position>
+      <salary>95000</salary>
+      <start_date>2020-10-12</start_date>
+      <phone>415-555-0112</phone>
+    </employee>
+    
+    <employee id="E013">
+      <first_name>Kevin</first_name>
+      <last_name>Chen</last_name>
+      <email>kevin.chen@techcorp.com</email>
+      <department_id>D006</department_id>
+      <position>Controller</position>
+      <salary>92000</salary>
+      <start_date>2019-06-15</start_date>
+      <phone>617-555-0113</phone>
+    </employee>
+  </employees>
+  
+  <projects>
+    <project id="P001">
+      <title>Cloud Migration Phase 2</title>
+      <description>Migrating legacy systems to AWS cloud infrastructure - Phase 2</description>
+      <department_id>D001</department_id>
+      <start_date>2024-02-01</start_date>
+      <end_date>2024-07-31</end_date>
+      <budget>180000</budget>
+      <status>In Progress</status>
+      <priority>Critical</priority>
+    </project>
+    
+    <project id="P002">
+      <title>Digital Marketing Campaign 2024</title>
+      <description>Q1, Q2 and Q3 marketing initiatives including social and digital</description>
+      <department_id>D002</department_id>
+      <start_date>2024-01-01</start_date>
+      <end_date>2024-09-30</end_date>
+      <budget>95000</budget>
+      <status>In Progress</status>
+      <priority>High</priority>
+    </project>
+    
+    <project id="P003">
+      <title>Leadership Development Program</title>
+      <description>Annual training, development and certification programs</description>
+      <department_id>D003</department_id>
+      <start_date>2024-02-15</start_date>
+      <end_date>2024-12-31</end_date>
+      <budget>65000</budget>
+      <status>In Progress</status>
+      <priority>Medium</priority>
+    </project>
+    
+    <project id="P004">
+      <title>International Sales Expansion</title>
+      <description>Expanding sales operations to APAC and EMEA markets</description>
+      <department_id>D004</department_id>
+      <start_date>2024-03-01</start_date>
+      <end_date>2024-12-31</end_date>
+      <budget>250000</budget>
+      <status>In Progress</status>
+      <priority>Critical</priority>
+    </project>
+    
+    <project id="P005">
+      <title>Process Automation Initiative</title>
+      <description>Automating and optimizing operational workflows and procedures</description>
+      <department_id>D005</department_id>
+      <start_date>2024-01-15</start_date>
+      <end_date>2024-06-30</end_date>
+      <budget>95000</budget>
+      <status>In Progress</status>
+      <priority>High</priority>
+    </project>
+    
+    <project id="P006">
+      <title>Financial Systems Upgrade</title>
+      <description>Upgrading ERP and accounting systems</description>
+      <department_id>D006</department_id>
+      <start_date>2024-04-01</start_date>
+      <end_date>2024-10-31</end_date>
+      <budget>120000</budget>
+      <status>Planned</status>
+      <priority>High</priority>
+    </project>
+  </projects>
+  
+  <performance_reviews>
+    <review id="R001">
+      <employee_id>E001</employee_id>
+      <fiscal_year>2024</fiscal_year>
+      <rating>Outstanding</rating>
+      <comments>Exceptional technical leadership and mentoring skills</comments>
+      <reviewer>Alice Johnson</reviewer>
+      <date>2024-01-10</date>
+    </review>
+    
+    <review id="R002">
+      <employee_id>E002</employee_id>
+      <fiscal_year>2024</fiscal_year>
+      <rating>Excellent</rating>
+      <comments>Strong contributor with excellent delivery track record</comments>
+      <reviewer>Alice Johnson</reviewer>
+      <date>2024-01-10</date>
+    </review>
+    
+    <review id="R003">
+      <employee_id>E005</employee_id>
+      <fiscal_year>2024</fiscal_year>
+      <rating>Outstanding</rating>
+      <comments>Excellent HR leadership and strategic people management</comments>
+      <reviewer>Carol Williams</reviewer>
+      <date>2024-01-15</date>
+    </review>
+    
+    <review id="R004">
+      <employee_id>E006</employee_id>
+      <fiscal_year>2024</fiscal_year>
+      <rating>Excellent</rating>
+      <comments>Outstanding sales performance and team leadership</comments>
+      <reviewer>David Martinez</reviewer>
+      <date>2024-01-20</date>
+    </review>
+  </performance_reviews>
+</organization>

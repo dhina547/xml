@@ -1,0 +1,335 @@
+/**
+ * Custom Side-by-Side Diff Viewer Styles
+ * Displays semantic XML changes with proper highlighting on both sides
+ */
+
+.side-by-side-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+/* Header */
+.diff-header {
+  display: flex;
+  align-items: center;
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-200);
+  padding: 0;
+}
+
+.diff-column-header {
+  flex: 1;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: var(--gray-700);
+  font-size: 0.95rem;
+}
+
+.diff-column-header.left {
+  border-right: 1px solid var(--gray-200);
+}
+
+.file-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.line-count {
+  color: var(--gray-500);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+/* Diff Content - Side by side columns */
+.diff-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.diff-column {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+  background: white;
+  border-right: 1px solid var(--gray-200);
+}
+
+.diff-column.right {
+  border-right: none;
+}
+
+/* Individual diff line */
+.diff-line {
+  display: flex;
+  align-items: stretch;
+  font-family: "Courier New", "Monaco", "Menlo", monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--gray-100);
+  background: white;
+}
+
+.diff-line.line-added {
+  background-color: #f0fdf4;
+}
+
+.diff-line.line-removed {
+  background-color: #fef2f2;
+}
+
+.diff-line.line-text-changed {
+  background-color: #fffbeb;
+}
+
+.diff-line.line-attr-changed {
+  background-color: #f0f9ff;
+}
+
+.diff-line.line-tag-changed {
+  background-color: #faf5ff;
+}
+
+/* Line number */
+.line-number {
+  display: inline-block;
+  width: 3.5rem;
+  padding: 0 1rem;
+  text-align: right;
+  background-color: var(--gray-100);
+  color: var(--gray-500);
+  user-select: none;
+  font-weight: 500;
+  flex-shrink: 0;
+  border-right: 1px solid var(--gray-200);
+}
+
+/* Line content */
+.line-content {
+  flex: 1;
+  padding: 0 1rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  display: flex;
+  align-items: center;
+}
+
+.line-content code {
+  font-family: "Courier New", "Monaco", "Menlo", monospace;
+  font-size: inherit;
+}
+
+/* Highlighting for changes within lines */
+mark {
+  background-color: transparent;
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+mark.text-change {
+  background-color: #fef08a;
+  color: #854d0e;
+  border: 1px solid #fde047;
+}
+
+mark.attr-change {
+  background-color: #e0f2fe;
+  color: #0c4a6e;
+  border: 1px solid #bae6fd;
+}
+
+mark.tag-change {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  border: 1px solid #e9d5ff;
+}
+
+/* Added nodes - Green */
+.diff-column .diff-line.line-added {
+  background-color: #f0fdf4 !important;
+}
+
+.diff-column .diff-line.line-added .line-number {
+  background-color: #dcfce7;
+  color: #16a34a;
+  border-right-color: #bbf7d0;
+}
+
+.diff-column .diff-line.line-added .line-content {
+  color: #15803d;
+}
+
+/* Removed nodes - Red */
+.diff-column .diff-line.line-removed {
+  background-color: #fef2f2 !important;
+}
+
+.diff-column .diff-line.line-removed .line-number {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border-right-color: #fecaca;
+}
+
+.diff-column .diff-line.line-removed .line-content {
+  color: #b91c1c;
+}
+
+/* Text changed - Yellow on both sides */
+.diff-column .diff-line.line-text-changed {
+  background-color: #fef08a !important;
+}
+
+.diff-column .diff-line.line-text-changed .line-number {
+  background-color: #fde047;
+  color: #854d0e;
+  border-right-color: #fcd34d;
+}
+
+.diff-column .diff-line.line-text-changed .line-content {
+  color: #854d0e;
+}
+
+/* Attribute changed - Blue on both sides */
+.diff-column .diff-line.line-attr-changed {
+  background-color: #e0f2fe !important;
+}
+
+.diff-column .diff-line.line-attr-changed .line-number {
+  background-color: #bae6fd;
+  color: #0c4a6e;
+  border-right-color: #7dd3fc;
+}
+
+.diff-column .diff-line.line-attr-changed .line-content {
+  color: #0c4a6e;
+}
+
+/* Tag changed - Purple on both sides */
+.diff-column .diff-line.line-tag-changed {
+  background-color: #f3e8ff !important;
+}
+
+.diff-column .diff-line.line-tag-changed .line-number {
+  background-color: #e9d5ff;
+  color: #6b21a8;
+  border-right-color: #d8b4fe;
+}
+
+.diff-column .diff-line.line-tag-changed .line-content {
+  color: #6b21a8;
+}
+
+/* Legend */
+.diff-legend {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+  background: var(--gray-50);
+  border-top: 1px solid var(--gray-200);
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 2px;
+  font-size: 0.75rem;
+}
+
+.legend-color.added {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #dcfce7;
+}
+
+.legend-color.removed {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fee2e2;
+}
+
+.legend-color.text-changed {
+  background: #fef08a;
+  color: #854d0e;
+  border: 1px solid #fde047;
+}
+
+.legend-color.attribute-changed {
+  background: #e0f2fe;
+  color: #0c4a6e;
+  border: 1px solid #bae6fd;
+}
+
+.legend-color.tag-changed {
+  background: #f3e8ff;
+  color: #6b21a8;
+  border: 1px solid #e9d5ff;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .line-number {
+    width: 3rem;
+    padding: 0 0.75rem;
+  }
+
+  .line-content {
+    padding: 0 0.75rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .diff-header {
+    flex-direction: column;
+  }
+
+  .diff-column-header {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .diff-content {
+    flex-direction: column;
+  }
+
+  .diff-column {
+    border-right: none;
+  }
+
+  .line-number {
+    width: 2.5rem;
+    padding: 0 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .line-content {
+    padding: 0 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .diff-legend {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}

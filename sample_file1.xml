@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <users>
+    <user id="1">
+      <name>John Doe</name>
+      <email>john@example.com</email>
+      <department>Engineering</department>
+      <active>true</active>
+    </user>
+    <user id="2">
+      <name>Jane Smith</name>
+      <email>jane@example.com</email>
+      <department>Product</department>
+      <active>true</active>
+    </user>
+  </users>
+  <metadata>
+    <version>1.0</version>
+    <exported>2024-01-15</exported>
+  </metadata>
+</root>
